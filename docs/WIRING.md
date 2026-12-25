@@ -2,6 +2,8 @@
 
 ![Wiring diagram](img/wiring.png)
 
+The wire colours in the diagram are the ones used in the original build. Yours may differ.
+
 ## Parts
 
 | Part | Purpose |
