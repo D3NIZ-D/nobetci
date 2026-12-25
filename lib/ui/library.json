@@ -1,0 +1,1 @@
+{ "name": "nobetci-ui", "version": "0.1.0", "description": "Screen drawing (same code on device and PC)", "build": { "srcDir": "src" } }

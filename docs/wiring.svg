@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1000" height="560" fill="#ffffff"/>
+<text x="30" y="42" font-size="22" font-weight="700" fill="#16202e">Nöbetçi battery wiring</text>
+<g fill="none" stroke-width="5" stroke-linejoin="round">
+<path stroke="#d32f2f" d="M190 180H270M430 180H490M600 180H640M800 180H840"/>
+<path stroke="#222" d="M190 260H270M430 260H640M800 260H840"/>
+<path stroke="#d32f2f" stroke-width="3" d="M620 180V400H650"/>
+<path stroke="#1769aa" stroke-width="3" d="M750 400H840M790 400V440"/>
+<path stroke="#222" stroke-width="3" d="M790 500V520H820V480H840"/>
+</g>
+<circle cx="620" cy="180" r="6" fill="#d32f2f"/><circle cx="790" cy="400" r="6" fill="#1769aa"/>
+<g fill="#f3f5f8" stroke="#16202e" stroke-width="2.5">
+<rect x="30" y="140" width="160" height="160" rx="8"/><rect x="270" y="140" width="160" height="160" rx="8"/>
+<rect x="490" y="150" width="110" height="60" rx="8"/><rect x="640" y="140" width="160" height="160" rx="8"/>
+<rect x="840" y="140" width="135" height="160" rx="8"/><rect x="840" y="360" width="135" height="150" rx="8"/>
+<rect x="650" y="384" width="100" height="32" rx="4"/><rect x="774" y="440" width="32" height="60" rx="4"/></g>
+<g fill="#16202e" font-size="17" font-weight="700" text-anchor="middle">
+<text x="110" y="128">Li-Po battery</text><text x="350" y="128">TP4056</text><text x="545" y="138">Switch</text><text x="720" y="128">MT3608</text>
+<text x="907" y="128">CYD · P1</text><text x="907" y="348">CYD · P3</text></g>
+<g fill="#16202e" font-size="16">
+<text x="165" y="186">+</text><text x="167" y="266">-</text><text x="110" y="216" text-anchor="middle" font-size="14">3.7 V</text><text x="110" y="236" text-anchor="middle" font-size="14">2000 mAh</text>
+<text x="280" y="186">B+</text><text x="280" y="266">B-</text><text x="420" y="186" text-anchor="end">OUT+</text><text x="420" y="266" text-anchor="end">OUT-</text>
+<text x="350" y="226" text-anchor="middle" font-size="14">Charging: USB-C</text>
+<text x="545" y="186" text-anchor="middle">On/Off</text>
+<text x="650" y="186">VIN+</text><text x="650" y="266">VIN-</text><text x="790" y="186" text-anchor="end">VOUT+</text><text x="790" y="266" text-anchor="end">VOUT-</text>
+<text x="720" y="226" text-anchor="middle" font-size="14">Set to 5.0 V</text>
+<text x="850" y="186">VIN</text><text x="850" y="266">GND</text><text x="850" y="406">IO35</text><text x="850" y="486">GND</text>
+<text x="700" y="406" text-anchor="middle">100K</text><text x="764" y="476" text-anchor="end">100K</text></g>
+<g fill="#44546a" font-size="15"><text x="30" y="380">Leave TX and RX unconnected.</text><text x="30" y="406">Set the output to 5.0 V before connecting the CYD.</text>
+<text x="30" y="432">Switch off before plugging USB into the CYD.</text><text x="30" y="458">Trust the board labels, not the wire colours.</text></g>
+</svg>
